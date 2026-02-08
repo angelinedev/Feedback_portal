@@ -116,6 +116,28 @@ export const classFacultySubjectMapping = [
   { class_id: 'ec2a', subject: 'Electromagnetic Fields', faculty_email: 'profverma@college.ac.in' }
 ];
 
-// Feedback submissions storage (in-memory)
+// Feedback submissions storage (persisted in localStorage)
 // Structure: { student_email, class_id, subject, faculty_email, ratings: [1-5, 1-5, ...], comment, timestamp }
-export let feedbackSubmissions = [];
+
+// Initialize from localStorage or use empty array
+const loadFeedbackSubmissions = () => {
+  try {
+    const stored = localStorage.getItem('feedloop_submissions');
+    return stored ? JSON.parse(stored) : [];
+  } catch (error) {
+    console.error('Error loading feedback submissions:', error);
+    return [];
+  }
+};
+
+export let feedbackSubmissions = loadFeedbackSubmissions();
+
+// Save submissions to localStorage
+export const saveFeedbackSubmissions = (submissions) => {
+  try {
+    localStorage.setItem('feedloop_submissions', JSON.stringify(submissions));
+    feedbackSubmissions = submissions;
+  } catch (error) {
+    console.error('Error saving feedback submissions:', error);
+  }
+};
