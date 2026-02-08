@@ -1,6 +1,6 @@
 // Utility functions for authentication and data processing
 
-import { students, faculty, classFacultySubjectMapping, classes, feedbackSubmissions } from '@/data/mockData';
+import { students, faculty, classFacultySubjectMapping, classes, feedbackSubmissions, saveFeedbackSubmissions } from '@/data/mockData';
 
 // Validate email format and determine user role
 export const authenticateUser = (email) => {
