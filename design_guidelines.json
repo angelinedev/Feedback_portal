@@ -142,7 +142,7 @@
       "Mobile-First: Ensure all charts and forms work on 320px+ screens."
     ]
   },
-  "instructions_to_main_agent": "You are building FeedLoop v2. Use the existing React scaffold in /app/frontend. Do not use 'Pure HTML' as the environment is already set up for React. Implement the mock data logic in /app/frontend/src/data/mockData.js. Use the 'Card' and 'Input' styles defined above. Ensure the 'Indigo-Teal-Cyan' palette is dominant. Use the provided image URLs for backgrounds. For charts, use 'react-chartjs-2' with the dark theme config provided.",
+  "instructions_to_main_agent": "You are building FeedLoop v2. Use the existing React scaffold in /app/frontend. Do not use 'Pure HTML' as the environment is already set up for React. Implement the mock data logic in /app/frontend/src/data/mockData.js. Use the 'Card' and 'Input' styles defined above. Ensure the 'Indigo-Teal-Cyan' palette is dominant. Use the provided image URLs for backgrounds. For charts, you MUST install 'chart.js' and 'react-chartjs-2' as they are missing from package.json. Use the dark theme config provided.",
   "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
     "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
     "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
