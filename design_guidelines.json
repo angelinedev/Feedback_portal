@@ -1,0 +1,167 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "FeedLoop v2",
+      "persona": "E1 - The Anti-AI Designer",
+      "tone": "Cyber-Academic, Sleek, Trustworthy, Anonymous",
+      "theme": "Dark Mode Only"
+    },
+    "typography": {
+      "font_family": {
+        "primary": "Inter, sans-serif",
+        "headings": "Inter, sans-serif"
+      },
+      "weights": {
+        "regular": 400,
+        "medium": 500,
+        "bold": 700,
+        "black": 900
+      },
+      "styles": {
+        "h1": "text-4xl md:text-6xl font-black tracking-tighter text-white",
+        "h2": "text-3xl md:text-4xl font-bold tracking-tight text-slate-100",
+        "h3": "text-xl md:text-2xl font-semibold tracking-tight text-slate-200",
+        "body": "text-base text-slate-400 leading-relaxed",
+        "label": "text-xs font-bold uppercase tracking-widest text-slate-500",
+        "nav": "text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors"
+      }
+    },
+    "colors": {
+      "palette": {
+        "background": {
+          "default": "#020617",
+          "paper": "#0f172a",
+          "glass": "rgba(15, 23, 42, 0.6)"
+        },
+        "primary": {
+          "main": "#6366f1",
+          "hover": "#4f46e5",
+          "glow": "rgba(99, 102, 241, 0.5)"
+        },
+        "secondary": {
+          "main": "#14b8a6",
+          "hover": "#0d9488",
+          "glow": "rgba(20, 184, 166, 0.5)"
+        },
+        "accent": {
+          "main": "#22d3ee",
+          "hover": "#06b6d4",
+          "glow": "rgba(34, 211, 238, 0.5)"
+        },
+        "text": {
+          "primary": "#f8fafc",
+          "secondary": "#94a3b8",
+          "muted": "#64748b"
+        },
+        "status": {
+          "success": "#10b981",
+          "error": "#ef4444",
+          "warning": "#f59e0b"
+        }
+      },
+      "gradients": {
+        "primary": "bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500",
+        "ocean": "bg-gradient-to-r from-teal-400 to-cyan-500",
+        "dark_glass": "bg-slate-900/60 backdrop-blur-xl border border-white/10"
+      }
+    },
+    "layout": {
+      "grid_system": "Mobile-first, 12-column grid (grid-cols-1 md:grid-cols-12)",
+      "spacing": {
+        "container_padding": "p-6 md:p-12",
+        "section_gap": "gap-8 md:gap-16",
+        "component_gap": "gap-4"
+      },
+      "containers": {
+        "max_width": "max-w-7xl mx-auto",
+        "card_radius": "rounded-2xl",
+        "button_radius": "rounded-full"
+      }
+    },
+    "components": {
+      "Card": {
+        "base": "bg-slate-900/50 backdrop-blur-md border border-white/5 rounded-2xl shadow-xl overflow-hidden",
+        "hover": "hover:border-indigo-500/30 hover:shadow-indigo-500/10 transition-all duration-300"
+      },
+      "Button": {
+        "primary": "bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-3 px-8 rounded-full shadow-lg shadow-indigo-500/20 transition-all transform hover:-translate-y-0.5",
+        "secondary": "bg-slate-800 hover:bg-slate-700 text-white font-medium py-3 px-6 rounded-full border border-slate-700 transition-all",
+        "outline": "bg-transparent border border-cyan-500/50 text-cyan-400 hover:bg-cyan-500/10 hover:border-cyan-400 font-medium py-2 px-6 rounded-full transition-all"
+      },
+      "Input": {
+        "base": "bg-slate-950/50 border border-slate-800 text-white placeholder-slate-600 rounded-lg focus:ring-2 focus:ring-cyan-500/50 focus:border-cyan-500 transition-all w-full p-3"
+      }
+    },
+    "visual_enhancers": {
+      "glassmorphism": "backdrop-blur-xl bg-white/5 border border-white/10",
+      "neon_glow": "shadow-[0_0_20px_rgba(99,102,241,0.3)]",
+      "noise_texture": "url('/assets/noise.png') opacity-5",
+      "animations": {
+        "fade_in": "animate-in fade-in duration-500",
+        "slide_up": "animate-in slide-in-from-bottom-4 duration-500",
+        "pulse_slow": "animate-pulse duration-[3000ms]"
+      }
+    },
+    "assets": {
+      "images": {
+        "login_bg": "https://images.unsplash.com/photo-1746470427686-4c3551f3d689?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "student_hero": "https://images.unsplash.com/photo-1614428288016-c465361c421d?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "faculty_hero": "https://images.unsplash.com/photo-1758413352522-235ad7e88918?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "campus_vibe": "https://images.unsplash.com/photo-1758413352522-235ad7e88918?crop=entropy&cs=srgb&fm=jpg&q=85"
+      },
+      "icons": "Lucide React (use strictly)"
+    },
+    "charts": {
+      "library": "Chart.js (via react-chartjs-2)",
+      "theme": {
+        "textColor": "#94a3b8",
+        "gridColor": "rgba(255, 255, 255, 0.05)",
+        "fontFamily": "Inter",
+        "colors": ["#6366f1", "#14b8a6", "#22d3ee", "#f472b6", "#a855f7"]
+      }
+    }
+  },
+  "implementation_guide": {
+    "tech_stack": "React, Tailwind CSS, Lucide React, Chart.js",
+    "file_structure": {
+      "components": "/app/frontend/src/components",
+      "pages": "/app/frontend/src/pages",
+      "data": "/app/frontend/src/data",
+      "utils": "/app/frontend/src/utils"
+    },
+    "mock_data_requirements": [
+      "students.json: email, name, class_id",
+      "faculty.json: email, name, assigned_subjects (array of {class_id, subject_name})",
+      "mappings.json: class_id -> subjects -> faculty_id",
+      "feedback.json: submission_id, student_email, faculty_email, subject, ratings (array of 6), comment, timestamp"
+    ],
+    "critical_rules": [
+      "Strict Anonymity: Never display student names in faculty reports.",
+      "Role-Based Access: Redirect based on email domain/list.",
+      "One-Time Submission: Disable form after submission.",
+      "Mobile-First: Ensure all charts and forms work on 320px+ screens."
+    ]
+  },
+  "instructions_to_main_agent": "You are building FeedLoop v2. Use the existing React scaffold in /app/frontend. Do not use 'Pure HTML' as the environment is already set up for React. Implement the mock data logic in /app/frontend/src/data/mockData.js. Use the 'Card' and 'Input' styles defined above. Ensure the 'Indigo-Teal-Cyan' palette is dominant. Use the provided image URLs for backgrounds. For charts, use 'react-chartjs-2' with the dark theme config provided.",
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts",
+    "Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
